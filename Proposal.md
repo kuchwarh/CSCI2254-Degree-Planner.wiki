@@ -1,6 +1,6 @@
 ###Team Members
 
-***
+**
 
 Meagan Gonzalez, Helene Kuchwara, Rahul Rakhit
 
