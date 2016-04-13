@@ -18,3 +18,5 @@ Meagan Gonzalez, Helene Kuchwara, Rahul Rakhit
 * Stored in a repository on Github
 
 ###Use Case Diagram
+
+![Use Case Diagram](https://cloud.githubusercontent.com/assets/15348294/14498951/64d3e854-016a-11e6-9e49-8808b51cbcae.png)
