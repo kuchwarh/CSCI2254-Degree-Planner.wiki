@@ -1,6 +1,7 @@
-Team Members: Meagan Gonzalez, Helene Kuchwara, Rahul Rakhit
+###Team Members
+Meagan Gonzalez, Helene Kuchwara, Rahul Rakhit
 
-Description:
+###Description
 
 * Purpose: The purpose will be to provide an online schedule planning tool for students. They will be able to view their core and major requirements and create a plan for each semester based on the classes that they need to take.
 
@@ -16,3 +17,4 @@ Description:
 
 * Stored in a repository on Github
 
+###Use Case Diagram
