@@ -1,5 +1,9 @@
 ## Student Users
 
+### Update fields of study:
+
+![Update fields](https://cloud.githubusercontent.com/assets/15348294/14696564/224601a8-074a-11e6-8692-e8b452510b60.png)
+
 ### Schedule courses:
 
 ![Scheduler Mock Up](https://cloud.githubusercontent.com/assets/15348294/14695670/4d38b016-0742-11e6-8359-cdc93eee3ed3.png)
