@@ -12,3 +12,7 @@
 ### Add a student:
 
 ![Add student](https://cloud.githubusercontent.com/assets/15348294/14696151/aa602a4a-0746-11e6-82a4-2ed34b9123c0.png)
+
+### Add core requirement:
+
+![Add core req](https://cloud.githubusercontent.com/assets/15348294/14696336/1e371b08-0748-11e6-9ce6-c90564786eb5.png)
