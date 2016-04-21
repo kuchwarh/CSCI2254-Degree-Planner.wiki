@@ -2,4 +2,4 @@
 
 ### Schedule courses:
 
-![Scheduler Mock Up](https://cloud.githubusercontent.com/assets/15348294/14695479/830cc242-0740-11e6-9c36-f5b3f3aeb0c6.png)
+![Scheduler Mock Up](https://cloud.githubusercontent.com/assets/15348294/14695670/4d38b016-0742-11e6-8359-cdc93eee3ed3.png)
