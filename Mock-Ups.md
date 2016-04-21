@@ -16,3 +16,7 @@
 ### Add core requirement:
 
 ![Add core req](https://cloud.githubusercontent.com/assets/15348294/14696336/1e371b08-0748-11e6-9ce6-c90564786eb5.png)
+
+### View student schedule:
+
+![View student schedule](https://cloud.githubusercontent.com/assets/15348294/14696465/3e4fb958-0749-11e6-9b0c-555586f6189d.png)
