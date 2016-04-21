@@ -1,5 +1,9 @@
 ## Student Users
 
+### View field of study requirements:
+
+![View field reqs](https://cloud.githubusercontent.com/assets/15348294/14696745/a8caa49e-074b-11e6-9599-fb505ad1b9e8.png)
+
 ### Update fields of study:
 
 ![Update fields](https://cloud.githubusercontent.com/assets/15348294/14696564/224601a8-074a-11e6-8692-e8b452510b60.png)
