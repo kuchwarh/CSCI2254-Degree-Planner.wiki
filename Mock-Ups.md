@@ -1,5 +1,9 @@
 ## Student Users
 
+### View core requirements:
+
+![View core reqs](https://cloud.githubusercontent.com/assets/15348294/14696779/d9b7fa34-074b-11e6-8c08-330ef7b37061.png)
+
 ### View field of study requirements:
 
 ![View field reqs](https://cloud.githubusercontent.com/assets/15348294/14696745/a8caa49e-074b-11e6-9599-fb505ad1b9e8.png)
