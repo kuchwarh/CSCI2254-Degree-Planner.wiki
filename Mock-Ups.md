@@ -1,3 +1,3 @@
 ## Student Users
 
-# Schedule courses:
+### Schedule courses:
